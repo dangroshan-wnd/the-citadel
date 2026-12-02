@@ -8,9 +8,6 @@ transformations, tests, documentation, and small static reference seeds.
 
 - `models/fantasy_football/` contains the active fantasy-football models moved
   from the application repository.
-- `models/career_page_snapshots/` declares the immutable
-  `landing.career_page_snapshots` source. No transformation lineage is claimed
-  until those models are implemented.
 
 Large raw extracts and disabled legacy datasets do not belong here. The former
 fantasy-football legacy seed CSVs intentionally remain with that repository for
